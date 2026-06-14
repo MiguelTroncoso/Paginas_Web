@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="168" viewBox="0 0 680 168" role="img" aria-labelledby="title desc">
+  <title id="title">Miguel Troncoso Servicios Tecnologicos</title>
+  <desc id="desc">Logo con monograma MT y nodos tecnologicos para Miguel Troncoso Servicios Tecnologicos.</desc>
+  <defs>
+    <linearGradient id="markGradient" x1="15" y1="16" x2="135" y2="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34d8f4"/>
+      <stop offset="0.52" stop-color="#1fb6a6"/>
+      <stop offset="1" stop-color="#f0b429"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#061012" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <path d="M84 10 148 47v74l-64 37-64-37V47L84 10Z" fill="#11181b"/>
+    <path d="M84 17 141 50v68l-57 33-57-33V50l57-33Z" fill="none" stroke="url(#markGradient)" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M45 106V62h12l27 31 27-31h12v44h-13V81l-23 26h-7L57 81v25H45Z" fill="#f8fbfb"/>
+    <path d="M75 54h58v13h-22v47H97V67H75V54Z" fill="#f8fbfb"/>
+    <circle cx="42" cy="50" r="5" fill="#34d8f4"/>
+    <circle cx="126" cy="122" r="5" fill="#f0b429"/>
+    <circle cx="144" cy="84" r="4" fill="#1fb6a6"/>
+    <path d="M46 50h22M126 122h-22M140 84h-18" fill="none" stroke="#f8fbfb" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+  </g>
+
+  <g fill="#101518">
+    <text x="180" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="0">Miguel Troncoso</text>
+    <text x="182" y="119" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0" fill="#1b6f69">Servicios Tecnologicos</text>
+    <path d="M184 134h276" stroke="#f0b429" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

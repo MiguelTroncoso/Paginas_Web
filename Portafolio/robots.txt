@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /.git/
+Disallow: /.github/
+Disallow: /node_modules/
+Disallow: /tmp/
+Disallow: /.env
+
